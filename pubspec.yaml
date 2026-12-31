@@ -1,5 +1,5 @@
 name: html_viewer
-description: "The Impact Arrow — visualizador de HTML local."
+description: "Folio — compositor e visualizador de páginas institucionais."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -38,6 +38,10 @@ dependencies:
   file_picker: ^10.3.10
   path_provider: ^2.1.5
   path: ^1.9.1
+  uuid: ^4.5.1
+  image_picker: ^1.1.2
+  share_plus: ^11.0.0
+  image: ^4.5.4
 
 dev_dependencies:
   flutter_test:
@@ -61,11 +65,10 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
-
-  # To add assets to your application, add an assets section, like this:
-  # assets:
-  #   - images/a_dot_burr.jpeg
-  #   - images/a_dot_ham.jpeg
+  assets:
+    - assets/starters/progenia/
+    - assets/starters/manejo/
+    - assets/starters/polimix/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
@@ -97,6 +100,6 @@ flutter_launcher_icons:
   android: true
   ios: true
   image_path: assets/app_icon.png
-  adaptive_icon_background: "#E8EAED"
+  adaptive_icon_background: "#111114"
   adaptive_icon_foreground: assets/app_icon.png
   remove_alpha_ios: true
